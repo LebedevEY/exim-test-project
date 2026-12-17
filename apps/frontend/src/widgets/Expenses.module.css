@@ -1,0 +1,115 @@
+.costList > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.breakdown {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.costList i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #3667fa;
+  flex-shrink: 0;
+}
+.breakdown {
+  justify-content: space-evenly;
+  gap: 7%;
+  height: calc(100% - 25px);
+  min-height: 265px;
+}
+.ring {
+  display: grid;
+  place-items: center;
+  width: min(46%, 224px);
+  border-radius: 100%;
+  aspect-ratio: 1;
+}
+.ring > div {
+  background: white;
+  border-radius: 100%;
+  width: 77%;
+  aspect-ratio: 1;
+  display: grid;
+  align-content: center;
+  text-align: center;
+  color: #768196;
+  font-size: 13px;
+}
+.ring b {
+  font-size: clamp(14px, 1.24vw, 21px);
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-top: 3px;
+  font-weight: 800;
+}
+.costList {
+  flex: 1;
+  max-width: 330px;
+  font-size: 13px;
+  color: #60708a;
+}
+.costList > div {
+  align-items: baseline;
+  margin: 18px 0;
+}
+.costList b {
+  display: block;
+  color: #18233b;
+  margin-top: 3px;
+  font-size: 14px;
+}
+.costList span {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 600;
+}
+@media (max-width: 1150px) {
+  .breakdown {
+    gap: 4%;
+  }
+}
+@media (max-width: 870px) {
+  .ring b {
+    font-size: 18px;
+  }
+}
+@media (max-width: 760px) {
+  .breakdown {
+    flex-direction: column;
+    padding-top: 20px;
+  }
+  .ring {
+    width: 190px;
+  }
+  .costList {
+    width: 100%;
+  }
+  .costList > div {
+    margin: 12px 0;
+  }
+  .costList b {
+    display: inline;
+    margin-left: 12px;
+  }
+}
+@media (min-width: 871px) and (max-width: 1000px) {
+  .costList {
+    font-size: 12px;
+  }
+  .costList > div {
+    gap: 5px;
+  }
+  .ring b {
+    font-size: 13px;
+  }
+}
+@media (max-width: 760px) {
+  .breakdown {
+    height: auto;
+  }
+}

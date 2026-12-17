@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: expim
+      POSTGRES_DB: expim
+    ports: ["127.0.0.1:56387:5432"]
+    volumes: ["data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d expim"]
+      interval: 2s
+      retries: 20
+  app:
+    build: .
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3080/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 10s
+      timeout: 4s
+      retries: 5
+    environment:
+      DATABASE_URL: postgres://postgres:expim@db:5432/expim
+      HOST: 0.0.0.0
+      DEMO_SEED: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["127.0.0.1:3080:3080"]
+volumes:
+  data:

@@ -1,0 +1,47 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+.grid:has(> :nth-child(4)) {
+  grid-template-columns: repeat(4, 1fr);
+}
+.grid b {
+  text-align: right;
+}
+.grid:last-child {
+  border: 0;
+}
+.grid:nth-child(2) {
+  font-size: 13px;
+  color: var(--muted);
+}
+.winner {
+  color: #057555;
+}
+@media (max-width: 650px) {
+  .grid,
+  .grid:has(> :nth-child(4)) {
+    grid-template-columns: repeat(2, 1fr);
+    font-size: 12px;
+  }
+  .grid span {
+    grid-column: 1/-1;
+    color: var(--muted);
+  }
+  .grid b:nth-child(2) {
+    text-align: left;
+  }
+  .grid:nth-child(2) span {
+    display: none;
+  }
+  .grid:has(> :nth-child(4)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .grid b {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

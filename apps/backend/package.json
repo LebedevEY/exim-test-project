@@ -1,0 +1,24 @@
+{
+  "name": "@expim/backend",
+  "private": true,
+  "dependencies": {
+    "@expim/contracts": "workspace:*",
+    "@nestjs/common": "^11.2.13",
+    "@nestjs/config": "^4.0.4",
+    "@nestjs/core": "^11.2.13",
+    "@nestjs/platform-express": "^11.2.13",
+    "@nestjs/swagger": "^11.4.8",
+    "@nestjs/typeorm": "^11.0.3",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "decimal.js": "^10.6.0",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typeorm": "~0.3.31"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node --watch dist/main.js"
+  }
+}

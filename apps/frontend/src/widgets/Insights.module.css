@@ -1,0 +1,60 @@
+.insights {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.insights button {
+  flex: 1 1 320px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 18px;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.insights button:hover {
+  border-color: var(--accent);
+}
+.insights b {
+  display: block;
+  color: var(--ink);
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+.insights svg:first-child {
+  box-sizing: content-box;
+  padding: 10px;
+  border-radius: 12px;
+  background: #edf2ff;
+  color: var(--accent);
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.insights button:first-child svg:first-child {
+  background: #ffedef;
+  color: #d53b50;
+}
+.insights svg:last-child {
+  margin-left: auto;
+  width: 17px;
+}
+.risk {
+  display: grid;
+  gap: 6px;
+  padding: 14px 0;
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  color: var(--muted);
+}
+.risk b {
+  color: var(--ink);
+}
+.risk:hover b {
+  color: var(--accent);
+}

@@ -1,0 +1,18 @@
+.range {
+  display: grid;
+  gap: 12px;
+  width: 272px;
+}
+.range div,
+.range label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.range input {
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px;
+  color: var(--ink);
+}

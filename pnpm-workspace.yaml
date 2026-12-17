@@ -1,0 +1,2 @@
+packages: [ "apps/*", "packages/*" ]
+allowBuilds: { esbuild: true, "@nestjs/core": false, '@scarf/scarf': false }
